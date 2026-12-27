@@ -45,7 +45,7 @@ bazel_dep(name = "llvm", version = "0.8.27", dev_dependency = True)
 # rules_java tracks what Bazel 9's own bazel_tools already forces into the
 # resolved graph — a lower pin here only buys the check_direct_dependencies
 # warning on every invocation.
-bazel_dep(name = "rules_java", version = "9.9.0")
+bazel_dep(name = "rules_java", version = "10.0.0")
 bazel_dep(name = "rules_jvm_external", version = "7.2")
 
 maven = use_extension("@rules_jvm_external//:extensions.bzl", "maven")
